@@ -7,4 +7,4 @@ print("Subtraction of two numbers is:",sub)
 mul=num1*num2
 print("Multiplication of two numbers is:",mul)
 div=num1/num2
-print("Division of two numbers is:",div)
+print("division of two numbers is:",div)
